@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140053
+timestamp: 2026-09-01T07:19:05Z
+hostname: ubuntu
+---[user: getent passwd]---
+deven386:x:1002:1004::/home/deven386:/bin/sh
+---[group: getent group]---
+ops:x:1003:deven386
+---[user-in-group: id]---
+uid=1002(deven386) gid=1004(deven386) groups=1004(deven386),1003(ops)
+---[file stat: home file mode/owner]---
+/home/deven386/report_7470.txt mode=644 owner=deven386 group=deven386
+---[sshd effective config]---
+port 2203
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: 6413dbe8af9a682fe1a2526ca09de8228087c6ba376bb4cb4142cb6ba6d9e275
+===END LAB1 SUBMISSION===
