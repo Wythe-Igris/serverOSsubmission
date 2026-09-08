@@ -1,0 +1,32 @@
+===BEGIN DHCP SUBMISSION===
+student_id: 6705140053
+timestamp: 2026-09-08T07:18:24Z
+hostname: ubuntu
+---[dhcpd.conf]---
+default-lease-time 86400;
+max-lease-time 86400;
+authoritative;
+
+subnet 192.168.13.0 netmask 255.255.255.0 {
+    range 192.168.13.90 192.168.13.190;
+    option routers 192.168.13.1;
+    option subnet-mask 255.255.255.0;
+}
+
+host reserved-client {
+    hardware ethernet 52:54:00:16:6c:b3;
+    fixed-address 192.168.13.206;
+}
+---[config syntax test: dhcpd -t]---
+Internet Systems Consortium DHCP Server 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+Config file: /etc/dhcp/dhcpd.conf
+Database file: /var/lib/dhcp/dhcpd.leases
+PID file: /var/run/dhcpd.pid
+---[service status]---
+active
+---[integrity]---
+conf_sha256: 0ba9cbe0c986477305750547a89a2ec397931a3b070c91e47d55ac6b8e627f10
+===END DHCP SUBMISSION===
