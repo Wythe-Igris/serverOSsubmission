@@ -1,0 +1,293 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Lab 11 \055 Cron \055 Resubmission)
+/Author (Theikdi Nyan)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 11 0 R 14 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 6 0 R
+/F2 8 0 R
+/F2-0 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5968
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.8 .839216 .866667 RG
+n 45 40 m 550 40 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .376471 .419608 rg
+BT 1 0 0 1 45 27 Tm (Theikdi Nyan | 6705140053 | 192-442) Tj T* ET
+BT 1 0 0 1 524.648 27 Tm (Page 1) Tj T* ET
+q
+1 0 0 1 51 773.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 58.117 0 Td (Lab 11: Reading and Reasoning About Cron) Tj T* -58.117 0 Td ET
+Q
+Q
+q
+1 0 0 1 51 754.39 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10 Tf 13.5 TL (Theikdi Nyan | Student ID: 6705140053) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 733.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10 Tf 13.5 TL (192-442 Server Operating System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 708.89 cm
+q
+.141176 .329412 .466667 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Part A: Reading schedules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 658.39 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (A1.) Tj /F1 10 Tf ( ) Tj /F3 9 Tf (*/7) Tj /F1 10 Tf ( runs at minutes 0, 7, 14, 21, 28, 35, 42, 49 and 56 of every hour, so it runs 9 x 24 = 216 times a day.) Tj T* (The gap is not always seven minutes because ) Tj /F3 9 Tf (/7) Tj /F1 10 Tf ( starts again in each hour's minute field, leaving only four) Tj T* (minutes between :56 and the next :00.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 624.39 cm
+q
+BT 1 0 0 1 0 17 Tm -0.008846 Tw 13.5 TL /F2 10 Tf 0 0 0 rg (A2.) Tj /F1 10 Tf ( ) Tj /F3 9 Tf (* 2 * * *) Tj /F1 10 Tf ( runs every minute from 02:00 to 02:59, giving 60 daily runs; ) Tj /F3 9 Tf (0 2 * * *) Tj /F1 10 Tf ( runs only once at 02:00.) Tj T* 0 Tw (Four-minute backups overlap under the first schedule, while the second starts only one daily backup.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 576.89 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (A3.) Tj /F1 10 Tf ( This runs at midnight on every Friday and on the 13th of every month, with only one run when both happen) Tj T* (together. The day-of-month ) Tj /F3 9 Tf (13) Tj /F1 10 Tf ( and day-of-week ) Tj /F3 9 Tf (5) Tj /F1 10 Tf ( use OR when both are restricted, so it does not mean only) Tj T* (Friday the 13th.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 542.89 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (A4.) Tj /F1 10 Tf ( It can run seven times a year, at 02:30 in months with a 31st; February is excluded. Missing dates never) Tj T* (match, so cron reports no error.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 495.39 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (A5.) Tj /F1 10 Tf ( ) Tj /F3 9 Tf (@reboot) Tj /F1 10 Tf ( replaces the five time fields with a run when the cron daemon starts, while ) Tj /F3 9 Tf (@daily) Tj /F1 10 Tf ( replaces them) Tj T* (with ) Tj /F3 9 Tf (0 0 * * *) Tj /F1 10 Tf (, meaning midnight. If the server is off from 23:00 to 08:00, cron misses that run; anacron can) Tj T* (run overdue daily tasks configured under it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 470.39 cm
+q
+.141176 .329412 .466667 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Part B: Accepted but not working) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 433.39 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B1.) Tj /F1 10 Tf ( Nothing is wrong with line 3: ) Tj /F3 9 Tf (*/5) Tj /F1 10 Tf ( runs ) Tj /F3 9 Tf (df -h /) Tj /F1 10 Tf ( every five minutes, and ) Tj /F3 9 Tf (>) Tj (>) Tj /F1 10 Tf ( adds its output to) Tj T* /F3 9 Tf (/var/log/labcron/disk-usage.log) Tj /F1 10 Tf (. If the directory exists and is writable, new disk reports appear in that log.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 385.89 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B2.) Tj /F1 10 Tf ( Line 4 has an extra ) Tj /F3 9 Tf (root) Tj /F1 10 Tf (: root's user crontab needs no username field. The shell tries to run ) Tj /F3 9 Tf (root) Tj /F1 10 Tf ( as a) Tj T* (command and normally gives "root: not found"; this error goes to cron mail if available, not a backup log, while) Tj T* (the system log records the attempted command.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 338.39 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B3.) Tj /F1 10 Tf ( Only stdout goes into ) Tj /F3 9 Tf (report.log) Tj /F1 10 Tf (: ) Tj /F3 9 Tf (2) Tj (>) Tj (&) Tj (1) Tj /F1 10 Tf ( first points stderr to stdout's original destination, and the later ) Tj /F3 9 Tf (>) Tj (>) Tj /F1 10 Tf  T* (moves only stdout into the file. This means errors miss the job log and may go to cron mail or be lost without) Tj T* (mail delivery; I would use ) Tj /F3 9 Tf (>) Tj (> /var/log/labcron/report.log 2) Tj (>) Tj (&) Tj (1) Tj /F1 10 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 304.39 cm
+q
+BT 1 0 0 1 0 17 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B4.) Tj /F1 10 Tf ( Line 6 uses ) Tj /F3 9 Tf (>) Tj /F1 10 Tf (, clearing ) Tj /F3 9 Tf (rotate.log) Tj /F1 10 Tf ( before each run and losing older entries. Add one ) Tj /F3 9 Tf (>) Tj /F1 10 Tf ( to make ) Tj /F3 9 Tf (>) Tj (>) Tj /F1 10 Tf ( append) Tj T* (instead.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 256.89 cm
+q
+BT 1 0 0 1 0 30.5 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B5.) Tj /F1 10 Tf ( In line 7, cron treats the unescaped ) Tj /F3 9 Tf (%) Tj /F1 10 Tf ( characters in ) Tj /F3 9 Tf (date +%Y%m%d) Tj /F1 10 Tf ( specially, splitting the command and) Tj T* (passing the rest as input before the shell runs it. This breaks the command substitution and stops the archive) Tj T* (being created; errors go to cron mail if available rather than an archive log, so I would write ) Tj /F3 9 Tf (date +\\%Y\\%m\\%d) Tj /F1 10 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 195.89 cm
+q
+BT 1 0 0 1 0 44 Tm 13.5 TL /F2 10 Tf 0 0 0 rg (B6.) Tj /F1 10 Tf ( One likely command was ) Tj /F3 9 Tf (\(crontab -l; echo "*/2 * * * * echo \\"Heartbeat at $\(date\)\\" >) Tj (>) Tj T* (/var/log/labcron/beat2.log"\) | crontab -) Tj /F1 10 Tf (. Without escaping ) Tj /F3 9 Tf ($) Tj /F1 10 Tf ( in ) Tj /F3 9 Tf ($\(date\)) Tj /F1 10 Tf (, the shell expands the date) Tj T* (during installation, so line 8 repeats November's timestamp every two minutes instead of checking the current) Tj T* (time.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.28 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+0.02 0.34 0.33 rg
+BT
+1 0 0 1 508.765 827.89 Tm
+(Resubmission) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2029
+>>
+stream
+Gatm;gQ(#H&:NH>(b?#9S(b/Z9>4qf(<u9E%?S#4iZFg>g0uUq$;&odTHE&/;GnK+FatU#i<r*"ourh$#ZJB&pR)]qY;S([*C;`<bmqT=Lg]fiSi/OD$A-fU4UW)$]ti54hZ&$L+c7G3632'gV&q^F\>_ou8A[Di1]lgG0OCh(QnK9'15$bWf8Jl#oUZPG[2CB1[Y.?UGFOPL6Rq#t1R%;]/=+aEN2G'KNdnq=C`GmMT4%7&2D7VtKnssh"cI'EaEbi"*%n^L\nQACY[">_eJ^TkjWKN!E/FS=BBog*&4GC$0.fRN8ab[4%)TO_dZQ^\4kdcj9DBWM/hQFWa=GN[L#RUOqGK>n[o*.$#,`Z8#;M'YWhuS,l7Tc*]8&(ZP$P6G]fW//k-0%/;dg/%Tqnnbp\&4C!/"8(&Jt\4Hn1R()gfjj,[*bncAVT/@P8J-!Q#c-d3:+9I94s$TA4cUmO;U*b%H"&:'UDq<Fli*]9="2aScB>R7K(mW@C[e@?oeb=ike0N"KaGM.qhD5Y/*s#BMeh(Q^.Pft!Bf/3%X/B9S"8QDXa+JtN[\ZFn_u'-*9ZXIk0pT%Uu*bCr'a>bnUchD/O(Q88tEl3M^`'=6d^N*]:gGMgL;9bJ=([c]*pDHU.IIg]LsV9.PVBuADHEr3_Og3q41o#+GI&hKGEUtgYoiJ.Va;G_,9c$<`LCS4)6#P0*8cDLfc!li\3SAp@jfUT*SFOnLrh\%Zo#mYdXQ">*,/pHVRRZ#N3E.5CR+J:D\9_PcK5^_-mH4PV!5P#"fH3(7C.j<"pP>sV4R$A[0'XT=bI7LT=C;k&;3eue/QgH@t%TOC6C^=SN4N"PA[^+1K/4q>C!Gd_$k<,oC8%%)aQ+N1L*NO58_B9R3Z`j"HN+l%s#H4eGrfqRqZSpXsJH-d!_P:M[)+Il-^)2->&7o4H^;g9>UJg!K9#JQ=O&uXDd]!82WDh&R(2Y!=fL]ZH,Zb;q-X.`AR[6Y$ThOu$f4V<meg5#MD7VPXNZ?ecJH0DIN2IM;?s*7QV%9`5/T+Vq@k.mI:>*(DTQG6AP,7G+qMI.e(8V15@FBF94HgB9-&s4tRkl0FmC?6Oe;-2GDBf=`U**r\S8.K^60s+%lGTB>**)Y,)eE:,e65N-&@&aVjS<ZrFdM?\it#$P1^tPXe;qJm(^%=`MU32sB<Y#eKQIq["!$qO\WfZ]M]^Ib<8CZTdL=`pl4L[CqGG7r"*PMucilJ^E^.!&KENou&7KoNGP.$:_%"R%iIN,9C#bQCbW&ogmdPfRJSJFDRnsAoe;W[S$_>ie;m"1sG!F=Agb6-QLqc/qRDTA`aoUA78_=G8<?aF[L3W:3KlQX,hO/_8>Q9bG=>aaUfn%4L!1]uiIP"LGC4<j=>g:d2T;a.F55m_^*U(67D=bgJK!m956eP&9Q^aj"H;Fh85j[EA+]DcI5t#[;'Y%>n&8*e8UrDLP'@LpGY_nH?Aj"B[%C!:nE5-N1O!=_7&/9B/+(nY/>K9RMBmY"O\VFIUkO$Z[g!"t6AugqVQaoY+j<,gU;r<FEVrW.Bimme!oV\&F*\lWO'-F`"g?7ec>FGG(JD&iT)%SaVclc[/#VC1L+Eg-NQ'd;>gMs2I'_:k:*@CnEltkVRQ#"__>Af;dM%ipscanG,Z3H&845r2jNnS3DF6\NfHe(dT:797'?Y29-@lFY#o-!<<k=MP^!pWZ2-^AjcMZ?&C-c[hGR&/HAYeW-6l%%^EilgTobDO,:Wrr4a#F4.bn"60=Idpd/PTM7c_`0dCe's3a1#bMY[<alL-?VX;4dTQ_UC\Y=dC;irZ:^+<&d>O\CLE?KoPn4mc*7+bYeQ(0B^tK7ib>&gFD"SUA)#a;<jnUNpk_p?20/PUHerc_iL$!_=Ppt%TSG%[_g'RmNQi2@ha!#C't%r^nJL^(9YS+%*DZ./rVR4Qk=6)9/4*,AfIbl@DO]mi2IH'-$0gdl(G5[&H&:^ErT?C`]7cgRk'I1(:3c%=cPVO#%'<r1ia\RTBT$-E9ekH$#LV&;CB~>
+endstream
+endobj
+13 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1661
+>>
+stream
+Gatm:gMYb8&:O:SbZg@`VKe:Q3G<sjW#Z[Dd3d"??In1.g1\$tln5+Akf7mZ.FF/i1T_5sYV+_%bF(/!-@qOj8bcZD!,iW,^.KM>@BkJ2O)e@X_Jb@=BElj8S#=AmhP^!I_#*FR%J^.t(i#F3@fE%Y_qEGUN%N8Kl,c2V-Bm[6U9'aE706>Xbbst>m#!GAa"YS>>/6ked:/)U;b?cE+>iuuditA/GoTU8qNB(OM`adB_;[7%IUqaT9MEksRc^r?SNk(#+a\2#b?9$EJYJN#ZT2Sl5=\;:,R*:rV=U2WM"3IMY9Ti"g$\VbKd7$K'q?HCYo^&#iU,>9-hRfLe6&l-QEG\pr@`JF*C2`EZ==#E\]NiE_OcpLheu_[0meksbH>5pPsiH3-s:dQJfE@37TIepU_pP7g^jN'B!8IkV,R^u_spV/o5J?$^)WKjkboEolo@ElS/4eOXE4U]CU<%SIZ5][:f<^7EorVPW"thOQeoPkEsI'Vf;A)ROKA5_29,[S@#NSR/JPF=0CC%ZW0Q.Wm&m^9l\FL8;B:'<T2T:K[FnG_>tAjkV-G'.gfgl3hTHhZbo3X;NcK%8Llet86$TVnG*G9L<5@`\J%C/%n]gX$_r]odS8Tn,N)U)KLf0&Z+bA[i)ibSNL\:]i)I81e"?4BZ)>5tTHU@p]/Y/(p]+,af<uH+QN<bH]'s;1L9B*.a_Ag[I6re54%aJR4Z'Q3>KMfX#:?*.cR15qe-q*$@VjEWZRU'M[jVmmpG?>3d/!"Xi7;B@W5R9M,]#4l'%7L<7QLJhKD%O2+-<m9eHI[T%BSF`/8(D90[XCP7PB!l"B_TAE_r)eSVcNh)/+RUm79`jY!U:$H15C<H]9=Oa82(,4JW;?.%]"N(XFg?6GXJP8&S&Qc%.P>De<nNSV*L8OmdRl)]@/oDOsfPf*eU)WNP8Lmf/FIll*.#1VQh["b,e]W,'Y?&/DCdlY8uQY7-H7nP5<9=j[/Jd%**MddRYht<Re\lTik@3;l.!OA;='mV&lEMnS*(Hm6_i+qt+X-KTfR/4U9:*-2cV!Wt9'Ic-gG5rFa*ma3F:m\62Gi4EFhcZ<+Yr$5NDd_#hXuTA<\Mqn:+nO\hA`AlQ;N_F'cj.q7LJnaZ:\GJ=p-m/*g#"Set[*PXu$"5_4r;J(EI>-*Bo6;3D#!npWq>Afdkd4anA\AI'(2bNc@X@Yf%.P`0D,r#k22:e>ioY#f2+Nu3(C.hKD4"pbh'aic5#AKONjtBerlR0^%ZRJ+$7.&=V6Z_-_]oZB+(eE9O4'J(C*uAjh<2SH(FSQM%$pefGDT24j3"Fd?L,OgHfs'<aQ]*sgQ/)_XLnhJIUf6Q@4`):\l;0-"p;/WsYt.NnA9ki,.@E=Z4L"%RPR6NA3ljJW\,aqXR^()!fBn8EL6hIU8@p;KI#9'W^,_gi)Hkiedl?9B4BS.gr]N^/h'K_SV8ACNe=b^[RFUE6Yi=Jh(po;!L``GL]aGS>D!BL/8L9HkTK<]R;,C^"9Tt'4\%O6_!DFnc9fc"lB00>70]k5LoMjF#[#AlAJ)]Z4Xg--:VZuN`FJ%b`me9[K3qFaP>3jFSZ%U=s]<OfV."BNaC0T>I_aA?hdBWEeiK7nJRNl_'o[SP:4J&M(gUEckQKDsM\oduoQe:%Di9Xf<g>I&~>
+endstream
+endobj
+xref
+0 16
+0000000007 65535 f 
+0000000015 00000 n 
+0000000121 00000 n 
+0000000194 00000 n 
+0000000243 00000 n 
+0000000505 00000 n 
+0000006525 00000 n 
+0000000009 00001 f 
+0000006632 00000 n 
+0000000000 00001 f 
+0000006744 00000 n 
+0000006850 00000 n 
+0000007048 00000 n 
+0000009170 00000 n 
+0000009223 00000 n 
+0000009421 00000 n 
+trailer
+<<
+/Size 16
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11175
+%%EOF

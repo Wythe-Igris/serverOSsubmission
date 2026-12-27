@@ -1,0 +1,23 @@
+===BEGIN DNS CHALLENGE SUBMISSION===
+student_id: 6705140053
+assigned_zone: vertex.lab
+timestamp: 2026-12-27T15:44:10Z
+---[zone file: /etc/bind/db.vertex.lab]---
+$TTL 604800
+@ IN SOA ns1.vertex.lab. hostmaster.vertex.lab. (
+    2026122701 604800 86400 2419200 604800 )
+@    IN NS ns1.vertex.lab.
+ns1  IN A  192.168.13.1
+www  IN A  192.168.13.27
+mail IN A  192.168.13.76
+wiki IN A  192.168.13.123
+---[named-checkzone]---
+zone vertex.lab/IN: loaded serial 2026122701
+OK
+---[dig @127.0.0.1 www.vertex.lab]---
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 51655
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;www.vertex.lab.                        IN      A
+www.vertex.lab.         604800  IN      A       192.168.13.27
+===END DNS CHALLENGE SUBMISSION===
