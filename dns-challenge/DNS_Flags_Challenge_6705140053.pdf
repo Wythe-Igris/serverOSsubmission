@@ -1,105 +1,329 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+/Producer (pypdf)
+/Author (Theikdi Nyan)
+/Title (DNS Flags Challenge \055 Resubmission)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 12 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+/Length 5416
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .423529 .396078 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 44 794 Tm (192-442    /    SERVER OPERATING SYSTEM) Tj T* ET
+.254902 .352941 .415686 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 480 794 Tm (27 DEC 2026) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 44 748 Tm (DNS Flags Challenge) Tj T* ET
+.254902 .352941 .415686 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 723 Tm (Theikdi Nyan     /     6705140053     /     Section 01) Tj T* ET
+.658824 .768627 .780392 RG
+n 44 700 m 551 700 l S
+n 44 59 m 551 59 l S
+.254902 .352941 .415686 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 44 37 Tm (BIND9     /     vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 525 37 Tm (1   /   2) Tj T* ET
+0 .423529 .396078 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 44 667 Tm (Setting up vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 643 Tm (The lab assigned four addresses to my student ID. I set up BIND9 as the primary server for) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 627 Tm (vertex.lab and used ns1.vertex.lab. as the name server. The final dot marks the full DNS name.) Tj T* ET
+.929412 .956863 .960784 rg
+n 44 512 507 96 re f*
+.07451 .172549 .258824 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 588 Tm (# /etc/bind/named.conf.local) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 573 Tm (zone "vertex.lab" {) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 558 Tm (    type master;) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 543 Tm (    file "/etc/bind/db.vertex.lab";) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 528 Tm (};) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 44 487 Tm (I checked the zone file with named-checkzone and loaded the configuration with named-checkconf -z.) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 470 Tm (Both checks passed. After restarting named, I confirmed that the service was active.) Tj T* ET
+0 .423529 .396078 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 44 426 Tm (Checking all four addresses) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 403 Tm (I queried the local server directly for each A record. For example, the web server query was) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F4 10 Tf 12 TL ET
+BT 1 0 0 1 44 377 Tm (dig @127.0.0.1 www.vertex.lab A +norecurse +noall +comments +answer) Tj T* ET
+.929412 .956863 .960784 rg
+n 44 331 507 28 re f*
+.07451 .172549 .258824 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 54 340 Tm (Host) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 198 340 Tm (Assigned IP) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 333 340 Tm (Returned IP) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 482 340 Tm (Flags) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 313 Tm (ns1.vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 198 313 Tm (192.168.13.1) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 333 313 Tm (192.168.13.1) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 482 313 Tm (qr aa ra) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 286 Tm (www.vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 198 286 Tm (192.168.13.27) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 333 286 Tm (192.168.13.27) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 482 286 Tm (qr aa ra) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 259 Tm (mail.vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 198 259 Tm (192.168.13.76) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 333 259 Tm (192.168.13.76) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 482 259 Tm (qr aa ra) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 54 232 Tm (wiki.vertex.lab) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 198 232 Tm (192.168.13.123) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 333 232 Tm (192.168.13.123) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 482 232 Tm (qr aa ra) Tj T* ET
+0 .423529 .396078 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 44 189 Tm (How I verified the answers) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 163 Tm (All four queries returned NOERROR and one matching address. The aa flag shows that BIND9) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 145 Tm (answered from its own zone. The qr flag marks a reply, and ra means the server offers recursion.) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 127 Tm (I used +norecurse, so the request did not set rd. The lab script on page 2 used a standard query,) Tj T* ET
+.07451 .172549 .258824 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 109 Tm (which set rd. Both queries returned the same address for www and both included aa.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 10 Tf
+12 TL
+ET
+0.02 0.34 0.33 rg
+BT
+1 0 0 1 482.65 724 Tm
+(Resubmission) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 6 0 obj
 <<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Author (Theikdi Nyan) /CreationDate (D:20261227221459+06'00') /Creator (anonymous) /Keywords () /ModDate (D:20261227221459+06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (DNS Flags Challenge | vertex.lab) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 2 /Kids [ 6 0 R 7 0 R ] /Type /Pages
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1559
+/BaseFont /Courier-Bold
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gau0C>Ar7S'RnB33(RDb-;d1rNkHu<SCYKA'Xf`(O,QK[>]asW\ZS$\^\<hS*2Q<f30<192JDA;ht_MA/d,F,&bDT[!$>flISG>hR,pS\a+r=i0Ua#mi:te0BEF3\KPhKVS0+0D'SpN_drm7EOquUB+\E<?KO78:c[;>drgiAal"KY>BEGZ88!AkapuWeps.7M*J,Te]IphtVj#Amb':5FZ2!Yf#5_:["?Y;?A\!C_2=//E]/e.^ADWD$.8g8*Vcr_8d^B[M$%IOhk)8H+%TO6MKiOWE<"d]Tt'YKn+4a]MkM=JE/c4'B)RG!1Mqb4fML/kGm&]2TuM!qp+f3=d9Zk7Ea0'P.uXb0B%p/)GMMHqm/0_orm)+1P7,m5WQr`6ha/dFt[MI6#8.i`ja)SF.9o3m#fQ1PoCjg*k&S:]SaF$e2W$>@eS,-;I26[gbW!s9H+8O!V8k`e#cW91<f^5;^3;\/ioW<4=H;bG7aSj?\d,d8h`>UchKWM/*tC/u4U)AlgA0F#K8c-&`'E"?D/V'qbMSQm@G7$0j"V,ifc-%Ju5X;(6-'QG2FSW6Lb9&>_N5WbBlMA;6'%3WuD].%)%"mG9KG<:5iM%2\-_*j'MLS+DO%:^?`pflZGOC207bkkZeH7q]bN;rUK^OpUaUuurrb0Dl@bXq+MGD\Fm`TuX@ALt,7s1PQp*'Zu<%0$fM,Hq[BS(DJB*&Ue,QbNuBTFG7F+;Y2Bnt962f*dDp!Gta#e:2g1l=B#/qbE^Oal)l&)r+po(HfCOOOg+>:<.Uf(<s]!BQduGQsXt1(H'Cih)\6JHmP3&b!/+aItb5tc@@k%O'J/dCG]U]-s0pg_2sA/*02$,Kkcu33Qt;[`Pc1ub0lA`NFAunW(></]XJ<-b1B/XnBG[sf<l@h?#",C!uB1S;VR:J\6aN8?WLEhp/&u@m1NkT,hC1KUGF-6Q7h(s,t_s0JmI]=Dld1Zr7!j>k',X&)K;J%Gs,G_=+RaKQAIX":2&^up`cqKYC"k*fpu)"&mS#IoiJ9Q8QqH,Q2q.:XAWgdpW/_n7ngq@47oP3q-r_[38_a5Vcksq'QfMV>L\S6(lgfk"7CHk(4<ugPoLFlO6IG8oSNIAVjC@02Qe.RfO<]thCUp7mLBP5#;6o3#2KQ60Qa(7MuElY$3SBS':m-$FZmI#_hm7/pLKuFE2juk?H_3A%kg#)*u_Y"U,\,"Xb!&td2q?-:>HEcDffpVLY(@W2Vc9b3/m:-JUSN1hLNHb&Dnnni]j.7S(f/#-Z/Za@p=\fMnJ@ZCh4]o4!LBCPS[U5At('"NBg\SDf/(/amI#g[CWt%=d(I3f4LL042IWb3L2U#MgDLA#AHZS+fY<hTk[$Ce$,oH&D6O&lcSk\Q3s4;TjgM`4;GR]2Q);EA5I;oIbW[f'3F?W8d`"t_@D"8:7T[KHnaUM6e?JgW\u+J8&82X/LXB;3</:6?+6B\kc[l5Q441^*W2E0[6P.UIe8E;bk@^-6ZR?epoP>6)rZg<R3hhK)b*:[bdXib)JH437dN58LoAa2V'dG+qSL+s%u,u0UA~>endstream
 endobj
 12 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1375
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 14 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1375
 >>
 stream
-Gau0C>>s9G'Ro4HS;09R)(b6ZmWQ[i?kkeDjAlo\Uns9;XT]D\E@!Vurq`5B'h4mI+f!19[^951mp*SJ=UG9r<.;#kJAVYI5?"3`U2uu^AjA0X0A7YD),)uW$_$Ke`-.fbfTVdB:a.j)Ft9`D<iTSYm@oCV?;[$u%"eRe6h(n;_/EW[MdO,)'$^>a#X=$*p[L+/?QaY>jClao>f%$`@1A)$:t'Hdk5dYTMp-")H:PaVZb"SAD3u`9g&_Hib]0#t&^DpN>c6:#Fr?=)5*)&G^SV;j<r<-DUPl*N?@PX4e#!!+P,DAQ$N<b)^t*j?fu0Zj+f=+!%/Hnpb5qt:C18X81`Pu4(Rj_&h.7-;mhHIk&BM[U?\l<&6FCX@m4-tK`Fg%['Ff.g>&u[pVf##bYInWF2_BrS0+#n`81$-2Ti_]>3g-+GYpkAf&#sPNMG#&>/E>9\9OaqZb<2nBiU:>YY-+@7^s:S:\oSg;5hA97WmZ"l'jm5+_@pU%rL^CRE1UZh?U!%"72(0'eKnR.6!U?O;a82bea'N>EGo!rp%>_9kAm]*Z7DZ,iH7RgFo3!BOZH,r:g40gfH=)%6=FeU)6#h8,o]uUUko<]#D_1+ba5m^SP80ecTh+G4?`U%$cCZ7`spAhln2,(8^P'%@(nOkdq$s"V#Faq7@"eDEDc5dZ\[/qLUb&+8[fsCPNKMqid<nPASscdJCtMl7tramjH'<0W$:A30_f]^^_%!#ZPkIF+rM`N%_r"[D>ca67@9\kHts<Fn>&"rL80"`*fu3:@KJtm]6OIEA_lEeh=0^Ajg/%eWR)Ct;%uG).:Y90XeFZTaA?7K2GsBh(XHF^LMg4r"7SW!?nU;W6%;^);$c8VW!NH-V,>F`YTD6lE2_b(QFmHAR,&^CkbS>/O43I15kYRtNa4oYU<%J'Ps4+demAI,9l$6\7@`s[+T%&;pg/#FDu6%U-$Nl=cMS8bALq"jc)W\H3[rGu3)]r_I-=?O@9^Jmkln_tbgm&Kke59rWu%2!GVL8Wi8)!YD_h!;[r2LJY&R4QlMTtI(OXpAljq@<*eD)qJm]2WKBRb2[7mnk9e>U2POg?>5d8!RLh!@rW8b'[A-?ur-@Ya%(T?*;k[Y:L,()]GBf_eRf_$V5I+b,umArJU&'#+3M8e6s&XB)#fHf*30o9"^W4F2*ptjL(O'J(#ns]3K!G/_tn3I637WO:>Y5^_?P.'O.SEN(bqTONZLF78F/$siYS#kjo32a^*IhYH%HC`#6=K]pde&@15W6Ej2D`Bp"&>/"@!6_[Y<:bAECE*e/U-Wl_aLB^f3lO7^jRoIV9@\T,>=8.o-Nq@S@c0Z3CatrS^Q89p7g>f`pa;rH80*rAFGBtNq\NMJ`.\~>endstream
+Gau0C>>s9G'Ro4HS;09R)(b6ZmWQ[i?kkeDjAlo\Uns9;XT]D\E@!Vurq`5B'h4mI+f!19[^951mp*SJ=UG9r<.;#kJAVYI5?"3`U2uu^AjA0X0A7YD),)uW$_$Ke`-.fbfTVdB:a.j)Ft9`D<iTSYm@oCV?;[$u%"eRe6h(n;_/EW[MdO,)'$^>a#X=$*p[L+/?QaY>jClao>f%$`@1A)$:t'Hdk5dYTMp-")H:PaVZb"SAD3u`9g&_Hib]0#t&^DpN>c6:#Fr?=)5*)&G^SV;j<r<-DUPl*N?@PX4e#!!+P,DAQ$N<b)^t*j?fu0Zj+f=+!%/Hnpb5qt:C18X81`Pu4(Rj_&h.7-;mhHIk&BM[U?\l<&6FCX@m4-tK`Fg%['Ff.g>&u[pVf##bYInWF2_BrS0+#n`81$-2Ti_]>3g-+GYpkAf&#sPNMG#&>/E>9\9OaqZb<2nBiU:>YY-+@7^s:S:\oSg;5hA97WmZ"l'jm5+_@pU%rL^CRE1UZh?U!%"72(0'eKnR.6!U?O;a82bea'N>EGo!rp%>_9kAm]*Z7DZ,iH7RgFo3!BOZH,r:g40gfH=)%6=FeU)6#h8,o]uUUko<]#D_1+ba5m^SP80ecTh+G4?`U%$cCZ7`spAhln2,(8^P'%@(nOkdq$s"V#Faq7@"eDEDc5dZ\[/qLUb&+8[fsCPNKMqid<nPASscdJCtMl7tramjH'<0W$:A30_f]^^_%!#ZPkIF+rM`N%_r"[D>ca67@9\kHts<Fn>&"rL80"`*fu3:@KJtm]6OIEA_lEeh=0^Ajg/%eWR)Ct;%uG).:Y90XeFZTaA?7K2GsBh(XHF^LMg4r"7SW!?nU;W6%;^);$c8VW!NH-V,>F`YTD6lE2_b(QFmHAR,&^CkbS>/O43I15kYRtNa4oYU<%J'Ps4+demAI,9l$6\7@`s[+T%&;pg/#FDu6%U-$Nl=cMS8bALq"jc)W\H3[rGu3)]r_I-=?O@9^Jmkln_tbgm&Kke59rWu%2!GVL8Wi8)!YD_h!;[r2LJY&R4QlMTtI(OXpAljq@<*eD)qJm]2WKBRb2[7mnk9e>U2POg?>5d8!RLh!@rW8b'[A-?ur-@Ya%(T?*;k[Y:L,()]GBf_eRf_$V5I+b,umArJU&'#+3M8e6s&XB)#fHf*30o9"^W4F2*ptjL(O'J(#ns]3K!G/_tn3I637WO:>Y5^_?P.'O.SEN(bqTONZLF78F/$siYS#kjo32a^*IhYH%HC`#6=K]pde&@15W6Ej2D`Bp"&>/"@!6_[Y<:bAECE*e/U-Wl_aLB^f3lO7^jRoIV9@\T,>=8.o-Nq@S@c0Z3CatrS^Q89p7g>f`pa;rH80*rAFGBtNq\NMJ`.\~>
+endstream
+endobj
+14 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
 endobj
 xref
-0 13
+0 15
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000341 00000 n 
-0000000446 00000 n 
-0000000556 00000 n 
-0000000761 00000 n 
-0000000966 00000 n 
-0000001035 00000 n 
-0000001323 00000 n 
-0000001389 00000 n 
-0000003040 00000 n 
+0000000015 00000 n 
+0000000124 00000 n 
+0000000190 00000 n 
+0000000239 00000 n 
+0000000516 00000 n 
+0000005984 00000 n 
+0000006091 00000 n 
+0000006198 00000 n 
+0000006310 00000 n 
+0000006422 00000 n 
+0000006528 00000 n 
+0000006639 00000 n 
+0000006841 00000 n 
+0000008309 00000 n 
 trailer
 <<
-/ID 
-[<a730573eb8a1c4eb45d53c42e6da44c5><a730573eb8a1c4eb45d53c42e6da44c5>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
-/Size 13
+/Size 15
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-4507
+8373
 %%EOF
